@@ -2,24 +2,32 @@
 
 You will need a keypair to assign to this instance
 
-1) From the 'instances' tab, click on 'create instance'
-  
- 1a) Select an m2.small flavour
-  
- 1b) Select boot from image 
-  
- 1c) Select the latest Ubuntu image (16.04 LTS in this case)
+1. From the __instances__ tab, click on 'create instance'
 
-2) From the 'access & security' tab, select your key pair
-  2a) Select ssh, http/s and port range 8888:8988 security groups if available, these can also be created later
+    a) Select an m2.small flavour
 
-3) From the 'Availability Zone' select the region closest to you (Melbourne in this case)
-  3a) If you have been allocated volume storage the instance must be in the same zone, use the advanced tab.
+    b) Select boot from image 
 
-4) Launch the instance and wait for it to become active
-  4a) Note the IP address of the instance
+    c) Select the latest Ubuntu image (16.04 LTS in this case)
 
-5) From the 'Volumes' tab, attach volume storage
-  5a) Under 'actions' select manage attachments
-  5b) Select the instance, click 'attach. Look for confirmation that the volume is attached to the instance
-  5c) Note the path of the volume (/dev/vdb in this case)
+2. From the __access & security__ tab, 
+
+    a) select your key pair
+
+    b) Select ssh, http/s and port range 8888:8988 security groups if available, these can also be created later
+
+3. From the __Availability Zone__ select the region closest to you (Melbourne in this case)
+
+    a) If you have been allocated volume storage the instance must be in the same zone, use the advanced tab.
+
+4. Click on __launch__ to launch the instance and wait for it to become active
+
+    a) Note the IP address of the instance
+
+5. From the __Volumes__ tab, attach volume storage
+
+    a) Under __actions__ drop down menu, select __manage attachments__
+
+    b) Select the instance, click __attach__. Look for confirmation that the volume is attached to the instance
+
+    c) Note the path of the volume (/dev/vdb in this case)
