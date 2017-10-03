@@ -3,9 +3,12 @@
 You will need a keypair to assign to this instance
 
 1) From the 'instances' tab, click on 'create instance'
-  1a) Select an m2.small flavour
-  1b) Select boot from image 
-  1c) Select the latest Ubuntu image (16.04 LTS in this case)
+  
+ 1a) Select an m2.small flavour
+  
+ 1b) Select boot from image 
+  
+ 1c) Select the latest Ubuntu image (16.04 LTS in this case)
 
 2) From the 'access & security' tab, select your key pair
   2a) Select ssh, http/s and port range 8888:8988 security groups if available, these can also be created later
