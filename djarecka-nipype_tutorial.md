@@ -1,1 +1,1 @@
-docker run -it --rm -p 8888:8888 -v ~/data:~/home/jovyan/data djarecka/nipype_tutorial jupyter notebook
+docker run -it --rm -p 8888:8888 -v /home/ubuntu/data/images/:/home/jovyan/images djarecka/nipype_tutorial jupyter notebook
